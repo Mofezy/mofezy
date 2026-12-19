@@ -11,7 +11,7 @@ virtualization and automation, based in Dammam, Saudi Arabia.
 
 ### Projects
 
-**[esp8266-gate-controller](https://github.com/mofezy/esp8266-gate-controller)**
+**Gate controller**
 Networked gate controller on an ESP8266 with relay actuation and limit-switch
 position feedback. Migrated off a cloud platform onto a self-hosted ESPHome
 stack to remove the third-party dependency and cut control latency.
